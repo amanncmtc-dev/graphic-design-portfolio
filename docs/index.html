@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aman — Graphic Designer</title>
+<meta name="description" content="Aman's selected graphic design work in travel, wellness and culture.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="gallery.js" defer></script>
+</head>
+<body>
+<header><img src="mark.svg" alt="" width="32" height="32"><span>Design portfolio</span><a href="#about">About ↓</a></header>
+<main>
+  <section class="intro" aria-label="Designer">
+    <h1>Aman<span>.</span></h1>
+    <div>Graphic Designer<small>India &nbsp; / &nbsp; 2026</small></div>
+  </section>
+  <section aria-labelledby="work">
+    <div class="bar">
+      <h2 id="work">Selected work <sup aria-live="polite" id="count"></sup></h2>
+      <nav aria-label="Filter work"></nav>
+    </div>
+    <div id="gallery"></div>
+    <noscript>Enable JavaScript to browse, or see the project links in the repository README.</noscript>
+  </section>
+  <section id="about">
+    <h2>About</h2>
+    <p>I’m Aman, a graphic designer based in India. I work on travel campaigns, wellness visuals and Hindi covers for short videos. I like finding the detail that tells a story at phone size, like a long receipt in a traveller’s hands.</p>
+  </section>
+</main>
+<footer><span>Includes AI-assisted imagery</span><a href="#">Back to top ↑</a></footer>
+<dialog aria-labelledby="project">
+  <div class="viewer">
+    <div class="stage"><img id="art" alt=""></div>
+    <div class="info">
+      <div class="tools"><small id="position"></small><button id="close" aria-label="Close project">×</button></div>
+      <h2 id="project"></h2><small id="format"></small><p id="description"></p>
+      <button id="frame" hidden></button>
+      <div class="controls"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
